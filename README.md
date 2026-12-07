@@ -1,4 +1,4 @@
-# Laptop Price Finder
+# Laptop and Price Webscraper
 
 A Python-based automation tool that uses Selenium WebDriver to collect laptop pricing data from a live sample e-commerce website and provide interactive filtering, sorting, and export functionality.
 
